@@ -3,4206 +3,4223 @@
     "domain": "google.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 254.86,
+    "response_time_ms": 316.25,
     "server": "gws",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "google.net",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 247.4,
+    "response_time_ms": 318.86,
     "server": "gws",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "google.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 228.68,
+    "response_time_ms": 337.63,
     "server": "sffe",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "google.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 371.86,
+    "response_time_ms": 543.54,
     "server": "Google Frontend",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "google.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 249.14,
+    "response_time_ms": 324.39,
     "server": "gws",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "google.ai",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 311.69,
+    "response_time_ms": 428.69,
     "server": "gws",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "youtube.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 322.6,
+    "response_time_ms": 343.83,
     "server": "ESF",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "youtube.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 149.43,
+    "response_time_ms": 160.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host youtube.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "youtube.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 79.4,
+    "response_time_ms": 116.37,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host youtube.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "youtube.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 57.16,
+    "response_time_ms": 112.17,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host youtube.io:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "youtube.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 328.44,
+    "response_time_ms": 344.41,
     "server": "ESF",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "youtube.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 139.02,
+    "response_time_ms": 156.12,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host youtube.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "facebook.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 459.22,
+    "response_time_ms": 497.55,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "facebook.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 106.19,
+    "response_time_ms": 140.09,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host facebook.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "facebook.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 110.85,
+    "response_time_ms": 202.57,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host facebook.org:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'facebook.org'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "facebook.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8549.53,
+    "response_time_ms": 8226.47,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "facebook.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 453.19,
+    "response_time_ms": 638.93,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "facebook.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 194.23,
+    "response_time_ms": 230.8,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host facebook.ai:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'facebook.ai'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "amazon.com",
     "status": "Issues Detected",
     "status_code": 503,
-    "response_time_ms": 325.06,
+    "response_time_ms": 779.98,
     "server": "Server",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "amazon.net",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 595.72,
+    "response_time_ms": 542.64,
     "server": "Apache/2.4.58 (Ubuntu)",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "amazon.org",
     "status": "Issues Detected",
     "status_code": 503,
-    "response_time_ms": 330.25,
+    "response_time_ms": 809.03,
     "server": "Server",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "amazon.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 1306.03,
+    "response_time_ms": 1666.63,
     "server": "istio-envoy",
     "tech_stack": [
       "Brightspot"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "amazon.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8552.35,
+    "response_time_ms": 8230.32,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "amazon.ai",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 525.73,
+    "response_time_ms": 499.76,
     "server": "CloudFront",
     "tech_stack": [
       "Next.js"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wikipedia.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 356.43,
+    "response_time_ms": 508.88,
     "server": "HAProxy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wikipedia.net",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 358.19,
+    "response_time_ms": 511.58,
     "server": "HAProxy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wikipedia.org",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 214.2,
+    "response_time_ms": 295.68,
     "server": "HAProxy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wikipedia.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 902.13,
+    "response_time_ms": 982.58,
     "server": "AmazonS3",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wikipedia.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 197.08,
+    "response_time_ms": 377.91,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host wikipedia.co:443 ssl:default [None]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host wikipedia.co:443 ssl:default [Connection reset by peer]"
   },
   {
     "domain": "wikipedia.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 257.25,
+    "response_time_ms": 306.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host wikipedia.ai:443 ssl:default [Name or service not known]"
   },
   {
     "domain": "instagram.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2184.35,
+    "response_time_ms": 2130.2,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "instagram.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8548.69,
+    "response_time_ms": 573.26,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host instagram.net:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'instagram.net'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "instagram.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 313.46,
+    "response_time_ms": 8228.83,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host instagram.org:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'instagram.org'. (_ssl.c:1017)\")]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "instagram.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8549.91,
+    "response_time_ms": 8228.25,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "instagram.co",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 852.51,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8228.74,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "instagram.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8549.86,
+    "response_time_ms": 8227.31,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "reddit.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 2392.32,
+    "response_time_ms": 4807.07,
     "server": "snooserv",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "reddit.net",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 7618.44,
+    "response_time_ms": 4217.67,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "reddit.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8549.31,
+    "response_time_ms": 8224.23,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "reddit.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 7239.0,
+    "response_time_ms": 8227.59,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host reddit.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "reddit.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8551.18,
+    "response_time_ms": 8229.52,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "reddit.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 584.42,
+    "response_time_ms": 4675.77,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host reddit.ai:443 ssl:default [Name or service not known]"
   },
   {
     "domain": "twitter.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 883.02,
+    "response_time_ms": 4348.04,
     "server": "cloudflare envoy",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "twitter.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.54,
+    "response_time_ms": 8229.3,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "twitter.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8545.87,
+    "response_time_ms": 8229.4,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "twitter.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 7973.07,
+    "response_time_ms": 8226.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host twitter.io:443 ssl:default [None]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "twitter.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 1031.05,
+    "response_time_ms": 6723.53,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "twitter.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2819.89,
+    "response_time_ms": 8222.99,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host twitter.ai:443 ssl:default [[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1017)]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "x.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8545.07,
+    "response_time_ms": 8226.46,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "x.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.16,
+    "response_time_ms": 8227.1,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "x.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8547.95,
+    "response_time_ms": 8225.99,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "x.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8548.09,
+    "response_time_ms": 8227.75,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "x.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8549.28,
+    "response_time_ms": 8227.65,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "x.ai",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 3938.4,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8225.53,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "yahoo.com",
-    "status": "Issues Detected",
-    "status_code": 404,
-    "response_time_ms": 551.11,
-    "server": "ATS",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8227.35,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "yahoo.net",
-    "status": "Issues Detected",
-    "status_code": 429,
-    "response_time_ms": 8483.5,
-    "server": "ATS",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8224.85,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "yahoo.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 5999.89,
+    "response_time_ms": 1736.01,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host yahoo.org:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'yahoo.org'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "yahoo.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8548.77,
+    "response_time_ms": 8224.69,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "yahoo.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 6141.1,
+    "response_time_ms": 8224.41,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host yahoo.co:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'yahoo.co'. (_ssl.c:1017)\")]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "yahoo.ai",
     "status": "Issues Detected",
     "status_code": 500,
-    "response_time_ms": 5901.77,
+    "response_time_ms": 3714.85,
     "server": "ATS",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "whatsapp.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1766.82,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8226.74,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "whatsapp.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8547.65,
+    "response_time_ms": 8226.63,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "whatsapp.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8548.81,
+    "response_time_ms": 8227.53,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "whatsapp.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 363.93,
+    "response_time_ms": 8226.64,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host whatsapp.io:443 ssl:default [Name or service not known]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "whatsapp.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8545.77,
+    "response_time_ms": 8223.91,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "whatsapp.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8547.3,
+    "response_time_ms": 8224.99,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "netflix.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2965.53,
-    "server": "envoy",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8226.22,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "netflix.net",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8547.37,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2246.04,
+    "server": "envoy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "netflix.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 7322.95,
+    "response_time_ms": 1953.73,
     "server": "envoy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "netflix.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8545.89,
+    "response_time_ms": 8226.1,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "netflix.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8547.75,
+    "response_time_ms": 8225.78,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "netflix.ai",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2920.1,
+    "response_time_ms": 1498.84,
     "server": "envoy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "linkedin.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 543.32,
-    "server": "ESF",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8225.8,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "linkedin.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 7375.26,
+    "response_time_ms": 2254.08,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host linkedin.net:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'linkedin.net'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "linkedin.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8546.42,
+    "response_time_ms": 2381.41,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host linkedin.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "linkedin.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8546.45,
+    "response_time_ms": 353.3,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host linkedin.io:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "linkedin.co",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 3125.52,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8223.58,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "linkedin.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.78,
+    "response_time_ms": 8226.03,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "openai.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8546.69,
+    "response_time_ms": 8225.9,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "openai.net",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1701.18,
-    "server": "nginx",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8225.03,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "openai.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.6,
+    "response_time_ms": 8224.9,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "openai.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.59,
+    "response_time_ms": 8223.47,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "openai.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8543.12,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 3881.98,
+    "server": "Hidden/CDN",
+    "tech_stack": [
+      "Express"
+    ],
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "openai.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.8,
+    "response_time_ms": 8222.8,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "bing.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 3527.43,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8222.63,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "bing.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.13,
+    "response_time_ms": 2433.24,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host bing.net:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'bing.net'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "bing.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.97,
+    "response_time_ms": 8220.86,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "bing.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2563.94,
+    "response_time_ms": 1822.82,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host bing.io:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "bing.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.76,
+    "response_time_ms": 8221.94,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "bing.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.42,
+    "response_time_ms": 8221.65,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "microsoft.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 1402.91,
+    "response_time_ms": 761.43,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "microsoft.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.16,
+    "response_time_ms": 4392.42,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host microsoft.net:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'microsoft.net'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "microsoft.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 8033.01,
+    "response_time_ms": 1171.44,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "microsoft.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 5726.47,
+    "response_time_ms": 8220.95,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host microsoft.io:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'microsoft.io'. (_ssl.c:1017)\")]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "microsoft.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 5633.09,
+    "response_time_ms": 2064.74,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host microsoft.co:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'microsoft.co'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "microsoft.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.94,
+    "response_time_ms": 8220.42,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "twitch.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 820.23,
+    "response_time_ms": 4776.13,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "twitch.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.29,
+    "response_time_ms": 8225.02,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "twitch.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.96,
+    "response_time_ms": 8223.97,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "twitch.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.58,
+    "response_time_ms": 8225.76,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "twitch.co",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1872.63,
+    "response_time_ms": 4760.49,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "twitch.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8546.22,
+    "response_time_ms": 8225.93,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "github.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8544.14,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1098.29,
+    "server": "github.com",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "github.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3742.36,
+    "response_time_ms": 2631.66,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host github.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "github.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.95,
+    "response_time_ms": 8223.4,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "github.io",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8543.85,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1483.27,
+    "server": "GitHub.com",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "github.co",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1492.77,
-    "server": "github.com",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8225.33,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "github.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8545.57,
+    "response_time_ms": 837.19,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host github.ai:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'github.ai'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "pinterest.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8543.86,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 961.21,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "pinterest.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 631.52,
+    "response_time_ms": 8225.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host pinterest.net:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "pinterest.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3632.97,
+    "response_time_ms": 8225.1,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host pinterest.org:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "pinterest.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 3238.32,
+    "response_time_ms": 1804.76,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "pinterest.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2750.58,
+    "response_time_ms": 4046.56,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "pinterest.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 7882.46,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8222.59,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "ebay.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8545.06,
-    "server": "Unknown",
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 2828.1,
+    "server": "AkamaiGHost",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "ebay.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3919.78,
+    "response_time_ms": 2164.68,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host ebay.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "ebay.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1451.45,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8225.16,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "ebay.io",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8544.9,
-    "server": "Unknown",
+    "status": "Issues Detected",
+    "status_code": 400,
+    "response_time_ms": 3567.76,
+    "server": "ebay-proxy-server",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "ebay.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.47,
+    "response_time_ms": 8221.96,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "ebay.ai",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2544.48,
+    "response_time_ms": 5340.22,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "aliexpress.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 3086.67,
+    "response_time_ms": 5034.08,
     "server": "Tengine/AServer-Ingress",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "aliexpress.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 4413.13,
+    "response_time_ms": 8221.58,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host aliexpress.net:443 ssl:default [Temporary failure in name resolution]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "aliexpress.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8545.53,
+    "response_time_ms": 8221.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "aliexpress.io",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 774.79,
-    "server": "Vercel",
-    "tech_stack": [
-      "Next.js"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8222.3,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "aliexpress.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.5,
+    "response_time_ms": 8225.58,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "aliexpress.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 987.4,
+    "response_time_ms": 1736.88,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host aliexpress.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "canva.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 6087.79,
+    "response_time_ms": 2556.56,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "canva.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.03,
+    "response_time_ms": 8222.28,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "canva.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.14,
+    "response_time_ms": 8223.55,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "canva.io",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8544.03,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Issues Detected",
+    "status_code": 521,
+    "response_time_ms": 1523.35,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "canva.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.63,
+    "response_time_ms": 1407.75,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host canva.co:443 ssl:default [Connect call failed ('217.70.184.38', 443)]"
   },
   {
     "domain": "canva.ai",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1847.07,
+    "response_time_ms": 3283.76,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "tiktok.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8541.24,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 4035.73,
+    "server": "nginx",
+    "tech_stack": [
+      "Goofy Node"
+    ],
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "tiktok.net",
     "status": "Issues Detected",
     "status_code": 404,
-    "response_time_ms": 1727.63,
+    "response_time_ms": 3838.08,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "tiktok.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 1004.6,
+    "response_time_ms": 8032.48,
     "server": "Apache/2.4.58 (Ubuntu) OpenSSL/3.0.13 mod_wsgi/5.0.0 Python/3.12",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "tiktok.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 982.31,
+    "response_time_ms": 8223.27,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host tiktok.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "tiktok.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8544.55,
+    "response_time_ms": 8223.19,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "tiktok.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.89,
+    "response_time_ms": 823.33,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host tiktok.ai:443 ssl:default [Connect call failed ('52.60.87.163', 443)]"
   },
   {
     "domain": "fandom.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.31,
+    "response_time_ms": 8220.29,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "fandom.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.28,
+    "response_time_ms": 8224.07,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "fandom.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8543.13,
+    "response_time_ms": 8221.14,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "fandom.io",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1236.37,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8223.44,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "fandom.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.45,
+    "response_time_ms": 7746.19,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host fandom.co:443 ssl:default [Temporary failure in name resolution]"
   },
   {
     "domain": "fandom.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8540.57,
+    "response_time_ms": 8222.61,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "imdb.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1528.15,
-    "server": "Server",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8220.85,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "imdb.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 6893.03,
+    "response_time_ms": 8223.25,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host imdb.net:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "imdb.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.05,
+    "response_time_ms": 2468.16,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host imdb.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "imdb.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.96,
+    "response_time_ms": 8220.67,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "imdb.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 7180.48,
+    "response_time_ms": 8222.27,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host imdb.co:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1017)]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "imdb.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3825.8,
+    "response_time_ms": 4107.11,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host imdb.ai:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1017)]"
   },
   {
     "domain": "cloudflare.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8542.16,
+    "response_time_ms": 8222.1,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "cloudflare.net",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1850.06,
+    "response_time_ms": 648.36,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "cloudflare.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1817.39,
+    "response_time_ms": 1978.44,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host cloudflare.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "cloudflare.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.49,
+    "response_time_ms": 8218.56,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "cloudflare.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8541.88,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 5592.64,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "cloudflare.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8539.45,
+    "response_time_ms": 8221.72,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "spotify.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 979.87,
-    "server": "envoy",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8222.61,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "spotify.net",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8540.93,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 3399.95,
+    "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "spotify.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.65,
+    "response_time_ms": 8221.31,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "spotify.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.84,
+    "response_time_ms": 8220.91,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "spotify.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.4,
+    "response_time_ms": 8220.81,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "spotify.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.79,
+    "response_time_ms": 8220.74,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "duckduckgo.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 3122.7,
+    "response_time_ms": 461.14,
     "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "duckduckgo.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 321.14,
+    "response_time_ms": 8219.28,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host duckduckgo.net:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "duckduckgo.org",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 4568.01,
-    "server": "nginx",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8219.13,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "duckduckgo.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.8,
+    "response_time_ms": 8218.95,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "duckduckgo.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.06,
+    "response_time_ms": 8218.72,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "duckduckgo.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2635.37,
+    "response_time_ms": 8218.6,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host duckduckgo.ai:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'duckduckgo.ai'. (_ssl.c:1017)\")]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "quora.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 2484.84,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8218.49,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "quora.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.57,
+    "response_time_ms": 8218.37,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "quora.org",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8537.31,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2721.6,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "quora.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.15,
+    "response_time_ms": 8218.08,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "quora.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 586.95,
+    "response_time_ms": 8220.43,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host quora.co:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "quora.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.76,
+    "response_time_ms": 6461.83,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host quora.ai:443 ssl:default [Temporary failure in name resolution]"
   },
   {
     "domain": "wordpress.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.67,
+    "response_time_ms": 8217.57,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "wordpress.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.55,
+    "response_time_ms": 8217.34,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "wordpress.org",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8536.46,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2425.49,
+    "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wordpress.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 5906.73,
+    "response_time_ms": 8217.2,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host groundwork.cc:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'groundwork.cc'. (_ssl.c:1017)\")]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "wordpress.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 1327.64,
+    "response_time_ms": 2275.34,
     "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "wordpress.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.12,
+    "response_time_ms": 8216.96,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "medium.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 8504.68,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.88,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "medium.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2180.54,
+    "response_time_ms": 5935.27,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host medium.net:443 ssl:default [[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1017)]"
   },
   {
     "domain": "medium.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8541.18,
+    "response_time_ms": 8216.48,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "medium.io",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1838.69,
+    "response_time_ms": 1310.63,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "medium.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 361.29,
+    "response_time_ms": 3638.69,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host medium.co:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "medium.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2421.62,
+    "response_time_ms": 1466.89,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host medium.ai:443 ssl:default [Connect call failed ('52.60.87.163', 443)]"
   },
   {
     "domain": "adobe.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 714.96,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8215.86,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "adobe.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.24,
+    "response_time_ms": 8219.73,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "adobe.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.96,
+    "response_time_ms": 8216.44,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "adobe.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 6295.44,
+    "response_time_ms": 4028.49,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "adobe.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1872.75,
+    "response_time_ms": 4080.65,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host adobe.co:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "adobe.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.53,
+    "response_time_ms": 3964.58,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host adobe.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "apple.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8534.12,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1874.56,
+    "server": "Apple",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "apple.net",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 4236.45,
-    "server": "Apple",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8219.87,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "apple.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.17,
+    "response_time_ms": 4892.25,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host apple.org:443 ssl:default [[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1017)]"
   },
   {
     "domain": "apple.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.58,
+    "response_time_ms": 8219.22,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "apple.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.76,
+    "response_time_ms": 8221.0,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "apple.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2886.78,
+    "response_time_ms": 6290.89,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host apple.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "roblox.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8537.7,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 3382.35,
+    "server": "public-gateway",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "roblox.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.6,
+    "response_time_ms": 1666.93,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host roblox.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "roblox.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 3536.36,
-    "server": "public-gateway",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8218.79,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "roblox.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.31,
+    "response_time_ms": 8220.68,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "roblox.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8539.0,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1698.93,
+    "server": "Apache",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "roblox.ai",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8537.13,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 6211.95,
+    "server": "CloudFront",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "paypal.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8538.85,
-    "server": "Unknown",
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 718.97,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "paypal.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.9,
+    "response_time_ms": 8220.79,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "paypal.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.7,
+    "response_time_ms": 8218.48,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "paypal.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3120.7,
+    "response_time_ms": 8220.3,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host paypal.io:443 ssl:default [Name or service not known]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "paypal.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.51,
+    "response_time_ms": 8218.26,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "paypal.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1320.36,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8220.52,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "vimeo.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.38,
+    "response_time_ms": 8218.1,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "vimeo.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.25,
+    "response_time_ms": 8219.89,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "vimeo.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.54,
+    "response_time_ms": 8218.04,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "vimeo.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2393.12,
+    "response_time_ms": 8217.95,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host vimeo.io:443 ssl:default [Name or service not known]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "vimeo.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8538.21,
+    "response_time_ms": 6357.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host vimeo.co:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "vimeo.ai",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 6807.77,
+    "response_time_ms": 2611.55,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "dropbox.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 4540.82,
-    "server": "envoy",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8219.38,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "dropbox.net",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 4463.19,
+    "response_time_ms": 1959.37,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "dropbox.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 3447.28,
-    "server": "envoy",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8218.92,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "dropbox.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.89,
+    "response_time_ms": 465.12,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host dropbox.io:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "dropbox.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8537.78,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1777.08,
+    "server": "Cowboy",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "dropbox.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.69,
+    "response_time_ms": 8217.85,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "salesforce.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 3838.58,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8219.92,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "salesforce.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.52,
+    "response_time_ms": 4977.29,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host salesforce.net:443 ssl:default [None]"
   },
   {
     "domain": "salesforce.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 3614.79,
+    "response_time_ms": 4070.41,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "salesforce.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8537.36,
+    "response_time_ms": 8219.84,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "salesforce.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.15,
+    "response_time_ms": 8216.93,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "salesforce.ai",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8535.28,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 4000.11,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "walmart.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8536.95,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2097.92,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "walmart.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.12,
+    "response_time_ms": 8218.98,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "walmart.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2781.04,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8219.01,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "walmart.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 7419.99,
+    "response_time_ms": 3643.55,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "walmart.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.91,
+    "response_time_ms": 2693.74,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host walmart.co:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "walmart.ai",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8536.75,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1134.56,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "zoom.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 4018.52,
+    "response_time_ms": 1251.34,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "zoom.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.65,
+    "response_time_ms": 8218.99,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "zoom.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.22,
+    "response_time_ms": 1540.16,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host zoom.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "zoom.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.07,
+    "response_time_ms": 8218.56,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "zoom.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2271.93,
+    "response_time_ms": 1692.72,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host zoom.co:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'zoom.co'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "zoom.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 3943.5,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.85,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "archive.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 554.81,
-    "server": "Vercel",
-    "tech_stack": [
-      "Next.js"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8218.51,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "archive.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.33,
+    "response_time_ms": 8218.77,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "archive.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2093.9,
-    "server": "nginx/1.26.3",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.76,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "archive.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 4924.54,
+    "response_time_ms": 3401.97,
     "server": "Apache/2.4.56 (Amazon Linux)",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "archive.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.04,
+    "response_time_ms": 8218.25,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "archive.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.51,
+    "response_time_ms": 8218.33,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "tumblr.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8535.39,
+    "response_time_ms": 8217.81,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "tumblr.net",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8533.87,
-    "server": "Unknown",
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 1992.27,
+    "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "tumblr.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.5,
+    "response_time_ms": 680.14,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host tumblr.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "tumblr.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.47,
+    "response_time_ms": 8214.61,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "tumblr.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 227.9,
+    "response_time_ms": 4170.84,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": "Cannot connect to host tumblr.co:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'tumblr.co'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "tumblr.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.49,
+    "response_time_ms": 1905.07,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host tumblr.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "booking.com",
     "status": "Online",
     "status_code": 202,
-    "response_time_ms": 3156.89,
+    "response_time_ms": 2840.86,
     "server": "CloudFront",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "booking.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.85,
+    "response_time_ms": 8214.89,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:31 UTC",
     "error": ""
   },
   {
     "domain": "booking.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 5171.67,
+    "response_time_ms": 8216.0,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host booking.org:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'booking.org'. (_ssl.c:1017)\")]"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "booking.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.95,
+    "response_time_ms": 4853.8,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": "Cannot connect to host booking.io:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'booking.io'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "booking.co",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2275.74,
-    "server": "nginx",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8217.29,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC",
+    "error": ""
   },
   {
     "domain": "booking.ai",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 7470.38,
+    "response_time_ms": 4235.88,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:31 UTC"
   },
   {
     "domain": "cnn.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 718.22,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8215.96,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "cnn.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8536.16,
+    "response_time_ms": 8219.42,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "cnn.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8534.46,
+    "response_time_ms": 8217.09,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "cnn.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2022.53,
+    "response_time_ms": 3069.24,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host cnn.io:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "cnn.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.76,
+    "response_time_ms": 8217.28,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "cnn.ai",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8534.59,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1781.92,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "bbc.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8531.23,
+    "response_time_ms": 8215.54,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bbc.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.84,
+    "response_time_ms": 8217.49,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bbc.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 6058.52,
-    "server": "Apache",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.91,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "bbc.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1946.1,
+    "response_time_ms": 8215.28,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host bbc.io:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "bbc.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.84,
+    "response_time_ms": 8218.75,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bbc.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3902.38,
+    "response_time_ms": 1368.09,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host bbc.ai:443 ssl:default [Name or service not known]"
   },
   {
     "domain": "nytimes.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8531.59,
+    "response_time_ms": 8214.09,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "nytimes.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.06,
+    "response_time_ms": 8216.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "nytimes.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.67,
+    "response_time_ms": 4432.79,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host nytimes.org:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nytimes.org'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "nytimes.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3253.51,
+    "response_time_ms": 8212.49,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host nytimes.io:443 ssl:default [Connection reset by peer]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "nytimes.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8531.15,
+    "response_time_ms": 8214.93,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "nytimes.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8533.77,
+    "response_time_ms": 2422.43,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host nytimes.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "gitlab.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8531.59,
+    "response_time_ms": 1339.18,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "400, message='Got more than 8190 bytes when reading: b\"default-src \\'self\\'; script-src \\'self\\' \\'unsafe-inline\\' \\'unsafe-eval\\' https://cdn.cookielaw.org https:...\".', url='https://about.gitlab.com/'"
   },
   {
     "domain": "gitlab.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.65,
+    "response_time_ms": 8214.7,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "gitlab.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3586.25,
+    "response_time_ms": 8213.59,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "400, message='Got more than 8190 bytes when reading: b\"default-src \\'self\\'; script-src \\'self\\' \\'unsafe-inline\\' \\'unsafe-eval\\' https://cdn.cookielaw.org https:...\".', url='https://about.gitlab.com/'"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "gitlab.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.9,
+    "response_time_ms": 4946.0,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "400, message='Got more than 8190 bytes when reading: b\"default-src \\'self\\'; script-src \\'self\\' \\'unsafe-inline\\' \\'unsafe-eval\\' https://cdn.cookielaw.org https:...\".', url='https://about.gitlab.com/'"
   },
   {
     "domain": "gitlab.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8530.4,
+    "response_time_ms": 684.62,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host gitlab.co:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gitlab.co'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "gitlab.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 6583.1,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.44,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "namecheap.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 4295.7,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.18,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "namecheap.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8531.15,
+    "response_time_ms": 2278.7,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host namecheap.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "namecheap.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 471.88,
+    "response_time_ms": 652.35,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host namecheap.org:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "namecheap.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8530.11,
+    "response_time_ms": 8216.21,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "namecheap.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.54,
+    "response_time_ms": 8213.53,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "namecheap.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8532.74,
+    "response_time_ms": 8214.01,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "hostinger.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2146.75,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8216.94,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "hostinger.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8531.66,
+    "response_time_ms": 8212.36,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "hostinger.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 8274.82,
+    "response_time_ms": 6261.89,
     "server": "Apache",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "hostinger.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8528.95,
+    "response_time_ms": 2031.8,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host hostinger.io:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "hostinger.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2094.84,
+    "response_time_ms": 3329.51,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "hostinger.ai",
     "status": "Issues Detected",
     "status_code": 525,
-    "response_time_ms": 3288.56,
+    "response_time_ms": 1121.02,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "godaddy.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1516.57,
+    "response_time_ms": 3503.37,
     "server": "AkamaiGHost",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "godaddy.net",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 6530.43,
-    "server": "AkamaiGHost",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8215.45,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "godaddy.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1953.26,
+    "response_time_ms": 917.67,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host godaddy.org:443 ssl:default [None]"
   },
   {
     "domain": "godaddy.io",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 7992.43,
+    "response_time_ms": 4586.4,
     "server": "AkamaiGHost",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "godaddy.co",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1610.32,
+    "response_time_ms": 3877.48,
     "server": "AkamaiGHost",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "godaddy.ai",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 2917.28,
-    "server": "AkamaiGHost",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8215.72,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "vercel.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8531.78,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 8114.62,
+    "server": "Vercel",
+    "tech_stack": [
+      "Next.js, Payload"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "vercel.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2030.29,
+    "response_time_ms": 8215.11,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host vercel.net:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1017)]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "vercel.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2440.73,
+    "response_time_ms": 5377.61,
     "server": "Vercel",
     "tech_stack": [
       "Next.js, Payload"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "vercel.io",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8530.91,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2093.25,
+    "server": "Vercel",
+    "tech_stack": [
+      "Next.js, Payload"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "vercel.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8528.57,
+    "response_time_ms": 8215.08,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "vercel.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8528.07,
+    "response_time_ms": 8215.14,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "netlify.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 807.38,
-    "server": "Netlify",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8215.19,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "netlify.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8527.9,
+    "response_time_ms": 8215.19,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "netlify.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8530.34,
+    "response_time_ms": 8214.77,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "netlify.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8530.24,
+    "response_time_ms": 8215.27,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "netlify.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8530.26,
+    "response_time_ms": 8210.42,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "netlify.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 7144.47,
-    "server": "Netlify",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8209.76,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "stripe.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8528.17,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2360.18,
+    "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "stripe.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.98,
+    "response_time_ms": 8209.68,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "stripe.org",
     "status": "Issues Detected",
     "status_code": 465,
-    "response_time_ms": 6480.85,
+    "response_time_ms": 4225.42,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "stripe.io",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1675.11,
-    "server": "nginx",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8214.05,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "stripe.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8529.99,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 5289.76,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "stripe.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8528.35,
+    "response_time_ms": 8213.94,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "shopify.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 5292.5,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8213.65,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "shopify.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1731.03,
+    "response_time_ms": 8210.13,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host shopify.net:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "shopify.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8529.15,
+    "response_time_ms": 8211.74,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "shopify.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.7,
+    "response_time_ms": 8213.44,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "shopify.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8529.24,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 3407.04,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "shopify.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8529.37,
+    "response_time_ms": 8209.64,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "wix.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8529.66,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 5360.25,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "wix.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 832.72,
+    "response_time_ms": 8213.22,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host wix.net:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "wix.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.81,
+    "response_time_ms": 1400.37,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host wix.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')]"
   },
   {
     "domain": "wix.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8527.22,
+    "response_time_ms": 8212.9,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "wix.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8525.77,
+    "response_time_ms": 1441.85,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host wix.co:443 ssl:default [Temporary failure in name resolution]"
   },
   {
     "domain": "wix.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8524.47,
+    "response_time_ms": 676.59,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host wix.ai:443 ssl:default [None]"
   },
   {
     "domain": "squarespace.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1488.46,
-    "server": "Squarespace",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8212.75,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "squarespace.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.33,
+    "response_time_ms": 686.63,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host squarespace.net:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1017)]"
   },
   {
     "domain": "squarespace.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.49,
+    "response_time_ms": 8212.66,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "squarespace.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.27,
+    "response_time_ms": 4773.55,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host squarespace.io:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1017)]"
   },
   {
     "domain": "squarespace.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1511.34,
+    "response_time_ms": 8212.52,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host squarespace.co:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1017)]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "squarespace.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8527.88,
+    "response_time_ms": 8212.44,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bitbucket.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.04,
+    "response_time_ms": 8212.16,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bitbucket.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.33,
+    "response_time_ms": 8212.59,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bitbucket.org",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 4150.41,
-    "server": "AtlassianEdge",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8210.74,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "bitbucket.io",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 834.59,
-    "server": "AtlassianEdge",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8210.65,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "bitbucket.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8526.02,
+    "response_time_ms": 8210.58,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "bitbucket.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8524.27,
+    "response_time_ms": 8210.38,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "docker.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 7038.98,
-    "server": "nginx",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8210.16,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "docker.net",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1697.23,
-    "server": "AkamaiGHost",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8210.06,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "docker.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.45,
+    "response_time_ms": 8209.96,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "docker.io",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8526.04,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1041.06,
+    "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "docker.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 6784.41,
+    "response_time_ms": 2797.13,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host docker.co:443 ssl:default [Connect call failed ('217.70.184.38', 443)]"
   },
   {
     "domain": "docker.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1740.82,
+    "response_time_ms": 8209.73,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host docker.ai:443 ssl:default [Temporary failure in name resolution]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "coursera.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8525.18,
+    "response_time_ms": 1931.78,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host coursera.com:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'coursera.com'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "coursera.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8525.06,
+    "response_time_ms": 8209.53,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "coursera.org",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8524.81,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 5449.39,
+    "server": "envoy",
+    "tech_stack": [
+      "Express"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "coursera.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1224.45,
+    "response_time_ms": 8209.32,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host coursera.io:443 ssl:default [Connect call failed ('217.70.184.38', 443)]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "coursera.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 6884.51,
+    "response_time_ms": 8209.09,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host coursera.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "coursera.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8524.48,
+    "response_time_ms": 7960.32,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host coursera.ai:443 ssl:default [Temporary failure in name resolution]"
   },
   {
     "domain": "udemy.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1738.85,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8208.97,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "udemy.net",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1977.82,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8208.91,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "udemy.org",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 3289.37,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8208.01,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "udemy.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1570.27,
+    "response_time_ms": 2349.25,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host udemy.io:443 ssl:default [Name or service not known]"
   },
   {
     "domain": "udemy.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8524.0,
+    "response_time_ms": 8208.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "udemy.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 8401.06,
-    "server": "nginx",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8208.44,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "stackoverflow.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.86,
+    "response_time_ms": 8208.39,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "stackoverflow.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.79,
+    "response_time_ms": 8208.3,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "stackoverflow.org",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8523.64,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 2573.8,
+    "server": "Apache",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "stackoverflow.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3441.94,
+    "response_time_ms": 3158.31,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host stackoverflow.io:443 ssl:True [SSLCertVerificationError: (1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'stackoverflow.io'. (_ssl.c:1017)\")]"
   },
   {
     "domain": "stackoverflow.co",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8523.49,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 3711.34,
+    "server": "Netlify",
+    "tech_stack": [
+      "Nuxt"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "stackoverflow.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 889.92,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8207.91,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "envato.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.33,
+    "response_time_ms": 8207.86,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "envato.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8525.41,
+    "response_time_ms": 1715.79,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host envato.net:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "envato.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.13,
+    "response_time_ms": 8207.73,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "envato.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2311.21,
+    "response_time_ms": 8207.56,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host envato.io:443 ssl:default [[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1017)]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "envato.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.97,
+    "response_time_ms": 8207.49,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "envato.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.74,
+    "response_time_ms": 8207.44,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "fiverr.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 1848.1,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8207.28,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "fiverr.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1644.77,
+    "response_time_ms": 4193.46,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host fiverr.net:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')]"
   },
   {
     "domain": "fiverr.org",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8522.53,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 4448.4,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "fiverr.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.41,
+    "response_time_ms": 4285.91,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host fiverr.io:443 ssl:default [Name or service not known]"
   },
   {
     "domain": "fiverr.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.32,
+    "response_time_ms": 8206.75,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "fiverr.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.25,
+    "response_time_ms": 8206.67,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "upwork.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 3931.75,
+    "response_time_ms": 2714.41,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "upwork.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.03,
+    "response_time_ms": 8206.58,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "upwork.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1575.15,
+    "response_time_ms": 8210.32,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host upwork.org:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "upwork.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.04,
+    "response_time_ms": 8210.39,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "upwork.co",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 1332.96,
+    "response_time_ms": 5745.09,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "upwork.ai",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8521.55,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 2878.15,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "freelancer.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2600.57,
+    "response_time_ms": 1465.81,
     "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "freelancer.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 6419.07,
+    "response_time_ms": 8206.31,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host freelancer.net:443 ssl:default [Temporary failure in name resolution]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "freelancer.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2782.58,
+    "response_time_ms": 2239.62,
     "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "freelancer.io",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8521.12,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1886.48,
+    "server": "nginx/1.14.0 (Ubuntu)",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "freelancer.co",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 604.27,
+    "response_time_ms": 4365.05,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "freelancer.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2374.96,
+    "response_time_ms": 1810.26,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host freelancer.ai:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "kickstarter.com",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 2916.39,
+    "response_time_ms": 1376.88,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "kickstarter.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8520.8,
+    "response_time_ms": 8207.19,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "kickstarter.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8520.71,
+    "response_time_ms": 8209.59,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "kickstarter.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2062.65,
+    "response_time_ms": 1865.26,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "kickstarter.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8520.29,
+    "response_time_ms": 8209.46,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "kickstarter.ai",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8520.15,
-    "server": "Unknown",
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 1165.57,
+    "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "indiegogo.com",
-    "status": "Issues Detected",
-    "status_code": 403,
-    "response_time_ms": 7522.16,
-    "server": "cloudflare",
-    "tech_stack": [
-      "Cloudflare"
-    ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8209.48,
+    "server": "Unknown",
+    "tech_stack": [],
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "indiegogo.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.68,
+    "response_time_ms": 8209.43,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "indiegogo.org",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8522.7,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Issues Detected",
+    "status_code": 403,
+    "response_time_ms": 1206.23,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "indiegogo.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8520.99,
+    "response_time_ms": 8209.52,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "indiegogo.co",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 5626.88,
-    "server": "Apache",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8209.45,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "indiegogo.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 2604.77,
+    "response_time_ms": 8209.42,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host indiegogo.ai:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "producthunt.com",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.29,
+    "response_time_ms": 8209.45,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "producthunt.net",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 1259.08,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8209.5,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "producthunt.org",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 3065.44,
+    "response_time_ms": 1544.46,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "producthunt.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.05,
+    "response_time_ms": 8206.24,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "producthunt.co",
     "status": "Issues Detected",
     "status_code": 403,
-    "response_time_ms": 3165.28,
+    "response_time_ms": 2387.82,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "producthunt.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 7618.28,
+    "response_time_ms": 8209.75,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host producthunt.ai:443 ssl:default [No address associated with hostname]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "techcrunch.com",
-    "status": "Offline / Expired / Unreachable",
-    "status_code": null,
-    "response_time_ms": 8520.25,
-    "server": "Unknown",
-    "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "status": "Online",
+    "status_code": 200,
+    "response_time_ms": 4958.59,
+    "server": "cloudflare",
+    "tech_stack": [
+      "Cloudflare",
+      "WordPress VIP <https://wpvip.com>"
+    ],
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "techcrunch.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.93,
+    "response_time_ms": 8210.5,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "techcrunch.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8522.96,
+    "response_time_ms": 8208.6,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "techcrunch.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 3317.46,
+    "response_time_ms": 8210.69,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host techcrunch.io:443 ssl:default [Name or service not known]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "techcrunch.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.16,
+    "response_time_ms": 2200.56,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": ""
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": "Cannot connect to host techcrunch.co:443 ssl:default [No address associated with hostname]"
   },
   {
     "domain": "techcrunch.ai",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2141.13,
-    "server": "openresty",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8208.33,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "theverge.com",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2098.84,
+    "response_time_ms": 950.49,
     "server": "Hidden/CDN",
     "tech_stack": [
       "Next.js"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "theverge.net",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 2823.46,
-    "server": "Hidden/CDN",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8210.19,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "theverge.org",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 2410.13,
+    "response_time_ms": 2229.69,
     "server": "Hidden/CDN",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "theverge.io",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8521.71,
+    "response_time_ms": 8208.14,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "theverge.co",
     "status": "Issues Detected",
     "status_code": 401,
-    "response_time_ms": 1488.93,
+    "response_time_ms": 2026.28,
     "server": "Hidden/CDN",
     "tech_stack": [
       "Express"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "theverge.ai",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.27,
+    "response_time_ms": 8210.3,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "wired.com",
-    "status": "Online",
-    "status_code": 200,
-    "response_time_ms": 636.67,
-    "server": "CloudFront",
+    "status": "Offline / Expired / Unreachable",
+    "status_code": null,
+    "response_time_ms": 8207.98,
+    "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "wired.net",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 8523.69,
+    "response_time_ms": 8209.9,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": ""
   },
   {
     "domain": "wired.org",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 6993.97,
+    "response_time_ms": 1841.88,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
+    "last_checked": "2026-12-25 04:56:32 UTC",
     "error": "Cannot connect to host wired.org:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')]"
   },
   {
     "domain": "wired.io",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 872.86,
+    "response_time_ms": 3632.89,
     "server": "cloudflare",
     "tech_stack": [
       "Cloudflare"
     ],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   },
   {
     "domain": "wired.co",
     "status": "Offline / Expired / Unreachable",
     "status_code": null,
-    "response_time_ms": 1144.91,
+    "response_time_ms": 8210.06,
     "server": "Unknown",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC",
-    "error": "Cannot connect to host wired.co:443 ssl:default [Name or service not known]"
+    "last_checked": "2026-12-25 04:56:32 UTC",
+    "error": ""
   },
   {
     "domain": "wired.ai",
     "status": "Online",
     "status_code": 200,
-    "response_time_ms": 739.43,
+    "response_time_ms": 6848.82,
     "server": "nginx",
     "tech_stack": [],
-    "last_checked": "2026-12-24 22:33:26 UTC"
+    "last_checked": "2026-12-25 04:56:32 UTC"
   }
 ]
